@@ -61,6 +61,8 @@ Both options need an ONBBITS account. The second also connects your store with W
 - **Encrypted API key:** your ONBBITS key is encrypted before it is saved in WordPress.
 - **HPOS compatible:** declares support for WooCommerce High-Performance Order Storage.
 
+![WooCommerce Settings](screenshots/image-1.png)
+
 <!-- Add screenshots here after uploading them to assets/images/
 ## 📸 Screenshots
 ![ONBBITS WP settings page in WordPress](assets/images/settings.png)
