@@ -187,19 +187,19 @@ The plugin sends data to `https://api.onbbits.io` to load templates, send OTP me
 **Is this WooCommerce WhatsApp plugin free?**<br/>
 Yes, the plugin is free and open source. Sending messages needs an ONBBITS plan. Meta's WhatsApp charges apply separately.
 
-**How do I recover abandoned carts on WhatsApp?**
+**How do I recover abandoned carts on WhatsApp?**<br/>
 Install the plugin, set the waiting time and switch on Abandoned Cart Notification in ONBBITS. The customer gets a reminder with a button to complete the purchase.
 
-**Can I send WooCommerce order updates on WhatsApp?**
+**Can I send WooCommerce order updates on WhatsApp?**<br/>
 Yes. Connect your store and webhook, then manage confirmed, delivered and cancelled messages from your ONBBITS account.
 
-**Can customers order and pay inside WhatsApp?**
+**Can customers order and pay inside WhatsApp?**<br/>
 Yes, with the WhatsApp Commerce feature and a payment option connected in ONBBITS.
 
-**Does it use the official WhatsApp Business API?**
+**Does it use the official WhatsApp Business API?**<br/>
 Yes. All messages go through ONBBITS using templates approved by Meta.
 
-**Why is my abandoned cart reminder not sent?**
+**Why is my abandoned cart reminder not sent?**<br/>
 Check that the waiting time is more than 0, the API key is saved and the customer has a phone number. WordPress scheduled tasks (WP-Cron) must also be running.
 
 ## 📝 License
