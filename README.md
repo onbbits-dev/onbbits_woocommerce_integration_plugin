@@ -11,7 +11,7 @@
 
 Connect the same store to your ONBBITS account, and you can also send order updates, sync your product catalog and take orders inside WhatsApp.
 
-### Plugin Settings
+## Plugin Settings
 ![Plugin Settings](screenshots/ConnectShopify.png)
 
 ## 🔗 Quick Links
