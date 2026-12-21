@@ -180,6 +180,8 @@ The plugin sends data to `https://api.onbbits.io` to load templates, send OTP me
 - [Terms and Conditions](https://onbbits.io/terms-and-conditions)
 - [Privacy Policy](https://onbbits.io/privacy-policy)
 
+![Plugin Settings](screenshots/thumbnail-4k.png)
+
 ## ❓ FAQ
 
 **Is this WooCommerce WhatsApp plugin free?**
