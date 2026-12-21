@@ -78,6 +78,8 @@ Both options need an ONBBITS account. The second also connects your store with W
 - Catalog, orders, payments, chatbot flows and broadcasts on one platform
 - Built in India for growing businesses
 
+![Abandoned Cart](screenshots/image-2.png)
+
 ## 🛠️ Tech Stack
 
 - 🐘 PHP 7.2+
