@@ -11,7 +11,7 @@
 
 Connect the same store to your ONBBITS account, and you can also send order updates, sync your product catalog and take orders inside WhatsApp.
 
-![Plugin Settings](screenshots/ConnectShopify.png)
+
 
 ## 🔗 Quick Links
 
@@ -61,7 +61,7 @@ Both options need an ONBBITS account. The second also connects your store with W
 - **Encrypted API key:** your ONBBITS key is encrypted before it is saved in WordPress.
 - **HPOS compatible:** declares support for WooCommerce High-Performance Order Storage.
 
-![WooCommerce Settings](screenshots/image-1.png)
+
 
 <!-- Add screenshots here after uploading them to assets/images/
 ## 📸 Screenshots
@@ -78,7 +78,7 @@ Both options need an ONBBITS account. The second also connects your store with W
 - Catalog, orders, payments, chatbot flows and broadcasts on one platform
 - Built in India for growing businesses
 
-![Abandoned Cart](screenshots/image-2.png)
+
 
 ## 🛠️ Tech Stack
 
@@ -139,7 +139,7 @@ A reminder needs the customer's phone number. It works best for logged-in custom
 
 See the [setup guide](https://help.onbbits.io/how-to-connect-woocommerce-whatsapp/) for the full steps.
 
-![Plugin Settings](screenshots/TemplateOnce.png)
+
 
 ### 6. Add WhatsApp OTP login (optional)
 
@@ -180,7 +180,7 @@ The plugin sends data to `https://api.onbbits.io` to load templates, send OTP me
 - [Terms and Conditions](https://onbbits.io/terms-and-conditions)
 - [Privacy Policy](https://onbbits.io/privacy-policy)
 
-![Plugin Settings](screenshots/thumbnail-4k.png)
+
 
 ## ❓ FAQ
 
