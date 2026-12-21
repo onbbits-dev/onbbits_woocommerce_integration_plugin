@@ -139,6 +139,8 @@ A reminder needs the customer's phone number. It works best for logged-in custom
 
 See the [setup guide](https://help.onbbits.io/how-to-connect-woocommerce-whatsapp/) for the full steps.
 
+![Plugin Settings](screenshots/TemplateOnce.png)
+
 ### 6. Add WhatsApp OTP login (optional)
 
 1. Create an authentication template with a copy code button, in English (US).
