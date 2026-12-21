@@ -184,7 +184,7 @@ The plugin sends data to `https://api.onbbits.io` to load templates, send OTP me
 
 ## ❓ FAQ
 
-**Is this WooCommerce WhatsApp plugin free?**
+**Is this WooCommerce WhatsApp plugin free?**<br/>
 Yes, the plugin is free and open source. Sending messages needs an ONBBITS plan. Meta's WhatsApp charges apply separately.
 
 **How do I recover abandoned carts on WhatsApp?**
